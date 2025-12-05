@@ -1,0 +1,7 @@
+{
+  "name": "The Libraraiyan",
+  "description": "An AI-powered personal book critic and librarian that curates reading lists based on your unique personality and intellectual interests.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
